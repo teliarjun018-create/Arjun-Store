@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arjun Store</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101522;
+  color: white;
+  text-align: center;
+}
+header {
+  background: #17243b;
+  padding: 25px;
+}
+h1 { color: #00e5ff; }
+.card {
+  background: #202d43;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+}
+button {
+  background: #00cba9;
+  color: black;
+  border: 0;
+  padding: 13px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+input, select {
+  padding: 13px;
+  width: 85%;
+  margin: 8px;
+  border-radius: 7px;
+  border: none;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>💎 ARJUN STORE</h1>
+<p>Fast • Trusted • Secure Free Fire Top-up</p>
+</header>
+
+<h2>🔥 Our Packages</h2>
+
+<div class="card">
+<h3>Weekly Membership</h3>
+<h2>Rs. 240</h2>
+</div>
+
+<div class="card">
+<h3>Weekly Lite</h3>
+<h2>Rs. 90</h2>
+</div>
+
+<div class="card">
+<h3>Monthly Membership</h3>
+<h2>Rs. 1060</h2>
+</div>
+
+<div class="card">
+<h2>🛒 Place Your Order</h2>
+<input id="uid" placeholder="Enter Free Fire UID">
+<select id="package">
+<option>Weekly Membership - Rs. 240</option>
+<option>Weekly Lite - Rs. 90</option>
+<option>Monthly Membership - Rs. 1060</option>
+</select>
+<button onclick="order()">Order Now</button>
+</div>
+
+<script>
+function order() {
+let uid = document.getElementById("uid").value;
+let pack = document.getElementById("package").value;
+if(!uid) {
+alert("Please enter your UID");
+return;
+}
+alert("Your order details:\nUID: "+uid+"\nPackage: "+pack);
+}
+</script>
+
+<footer>
+<p>© 2026 Arjun Store. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
